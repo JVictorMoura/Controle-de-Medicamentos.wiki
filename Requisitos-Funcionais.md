@@ -7,7 +7,7 @@ O sistema deve permitir que o usuário cadastre medicamentos informando nome, do
 Referência:
 RdN1, HU1
 
-Critério de aceitação:
+Critério de aceitação:<br>
 **Cadastro de medicamento**
 **Dado que** o cuidador está na tela de cadastro
 **Quando** ele informar nome, dose, horário e quantidade do medicamento
