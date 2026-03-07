@@ -1,5 +1,5 @@
 1. Cadastro de medicamentos:
-Como cuidador, quero cadastrar medicamentos com dose, horário e quantidade, para organizar os medicamentos que precisam ser dados ao paciente.
+Como cuidador, quero cadastrar medicamentos com dose, horário e quantidade, para organizar os medicamentos que precisam ser dados ao incapaz.
 
 2. Visualizar medicamentos do dia:
 Como cuidador, quero visualizar os medicamentos programados para o dia, para saber quais doses ainda precisam ser administradas.
