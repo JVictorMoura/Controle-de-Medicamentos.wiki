@@ -22,7 +22,7 @@ O sistema deve exibir ao usuário a lista de medicamentos programados para o dia
 Referência:<br>
 RdN2, HU2
 
-Critério de aceitação
+Critério de aceitação<br>
 **Visualizar medicamentos do dia**<br>
 **Dado que** existem medicamentos cadastrados no sistema<br>
 **Quando** o cuidador acessar a tela principal<br>
@@ -37,7 +37,7 @@ O sistema deve permitir que o usuário registre a aplicação de um medicamento,
 Referência:<br>
 RdN3, HU3
 
-Critério de aceitação
+Critério de aceitação<br>
 **Registrar medicamento aplicado**<br>
 **Dado que** existe um medicamento programado para o dia<br>
 **Quando** o cuidador marcar o medicamento como MEDICAÇÃO DADA<br>
@@ -52,7 +52,7 @@ O sistema deve permitir que o usuário visualize o histórico de aplicações de
 Referência:<br>
 RdN3, HU4
 
-Critério de aceitação
+Critério de aceitação<br>
 **Consultar histórico**<br>
 **Dado que** existem registros de medicamentos já aplicados<br>
 **Quando** o cuidador acessar a tela de histórico<br>
