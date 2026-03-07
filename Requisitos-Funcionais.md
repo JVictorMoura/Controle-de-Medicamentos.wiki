@@ -22,8 +22,7 @@ O sistema deve exibir ao usuário a lista de medicamentos programados para o dia
 Referência:<br>
 RdN2, HU2
 
-Critério de aceitação (Gherkin)
-
+Critério de aceitação
 **Visualizar medicamentos do dia**<br>
 **Dado que** existem medicamentos cadastrados no sistema<br>
 **Quando** o cuidador acessar a tela principal<br>
@@ -39,7 +38,6 @@ Referência:<br>
 RdN3, HU3
 
 Critério de aceitação
-
 **Registrar medicamento aplicado**<br>
 **Dado que** existe um medicamento programado para o dia<br>
 **Quando** o cuidador marcar o medicamento como MEDICAÇÃO DADA<br>
@@ -55,7 +53,6 @@ Referência:<br>
 RdN3, HU4
 
 Critério de aceitação
-
 **Consultar histórico**<br>
 **Dado que** existem registros de medicamentos já aplicados<br>
 **Quando** o cuidador acessar a tela de histórico<br>
@@ -70,8 +67,7 @@ O sistema deve atualizar automaticamente a quantidade disponível de um medicame
 Referência:<br>
 RdN4, HU5
 
-Critério de aceitação (Gherkin)<br>
-
+Critério de aceitação<br>
 **Atualizar quantidade de medicamento**<br>
 **Dado que** um medicamento possui quantidade cadastrada<br>
 **Quando** o cuidador registrar uma dose como MEDICAÇÃO DADA<br>
