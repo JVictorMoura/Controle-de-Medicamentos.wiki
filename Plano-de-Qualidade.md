@@ -13,8 +13,6 @@ Para este projeto foram escolhidos alguns atributos de qualidade considerados ma
 
 1.1 Adequação Funcional
 
-Justificativa
-
 O sistema precisa funcionar corretamente e atender às funcionalidades principais, como cadastro de medicamentos, controle de horários e acompanhamento da quantidade de remédios disponíveis.
 
 Metas quantitativas
@@ -24,8 +22,6 @@ Metas quantitativas
 
 
 1.2 Usabilidade
-
-Justificativa
 
 O sistema será utilizado por familiares ou cuidadores, e possivelmente por pessoas que não têm muita experiência com tecnologia. Por isso, é importante que a interface seja simples e fácil de entender.
 
@@ -38,8 +34,6 @@ Metas quantitativas
 
 1.3 Confiabilidade
 
-Justificativa
-
 Como o sistema controla medicamentos, é importante que ele funcione corretamente e não apresente erros que possam prejudicar o controle dos remédios.
 
 Metas quantitativas
@@ -48,8 +42,6 @@ Metas quantitativas
 
 
 1.4 Eficiência de Desempenho
-
-Justificativa
 
 O sistema precisa responder rapidamente às ações do usuário para não dificultar o uso no dia a dia.
 
@@ -88,4 +80,3 @@ Em um ambiente profissional, existem outras formas mais avançadas de avaliar a 
 	Monitoramento contínuo do sistema em ambiente real de uso<br>
 	Ferramentas de análise automática da qualidade do código<br>
 
-No contexto deste projeto acadêmico, não será possível aplicar todos esses métodos devido ao tempo e aos recursos disponíveis. Porém, em um cenário profissional, essas práticas seriam recomendadas para garantir ainda mais a qualidade do software.
