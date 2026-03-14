@@ -95,4 +95,3 @@ Em um ambiente profissional, existem outras formas mais avançadas de avaliar a 
 
 No contexto deste projeto acadêmico, não será possível aplicar todos esses métodos devido ao tempo e aos recursos disponíveis. Porém, em um cenário profissional, essas práticas seriam recomendadas para garantir ainda mais a qualidade do software.
 ***
-blablabla
