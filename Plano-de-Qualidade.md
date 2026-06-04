@@ -63,7 +63,7 @@ Para realizar a avaliação do sistema serão utilizados os seguintes métodos:
 
 ---
 
-## Métodos de medição recomendados em contexto profissional
+## 3. Métodos de medição recomendados em contexto profissional
 
 Em um ambiente profissional, existem outras formas mais avançadas de avaliar a qualidade de um sistema. Alguns exemplos são:
 * Testes automatizados utilizando ferramentas específicas
