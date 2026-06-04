@@ -8,7 +8,7 @@ Para definir os critérios de qualidade do sistema foi utilizado como referênci
 
 ---
 
-## Índice pretendido para os atributos de qualidade relevantes
+## 1. Índice pretendido para os atributos de qualidade relevantes
 
 Para este projeto foram escolhidos alguns atributos de qualidade considerados mais importantes para o funcionamento do sistema.
 
@@ -44,7 +44,7 @@ O sistema precisa responder rapidamente às ações do usuário para não dificu
 
 ---
 
-## Metodologia para validação do índice obtido
+## 2. Metodologia para validação do índice obtido
 
 ### 2.1 Métricas utilizadas
 Para avaliar se o sistema está atendendo aos critérios de qualidade definidos, serão utilizadas algumas métricas, como:
