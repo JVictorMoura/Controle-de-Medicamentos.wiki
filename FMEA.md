@@ -25,16 +25,13 @@
 
 Representação gráfica dos riscos por **Severidade × Ocorrência**. Quanto mais alto e à direita, maior o risco.
 
-```
-Severidade
-10 |                        
- 9 | F1        F4     F6    
- 8 | F2  F8    F9  F11 F6   
- 7 | F5        F12 F10      
- 6 | F5                     
-   |___________________________
-     1    2    3    4    5   Ocorrência
-```
+|  | **O1 — Muito Improvável** | **O2 — Improvável** | **O3 — Pouco Provável** | **O4 — Provável** | **O5 — Altamente Provável** |
+|---|---|---|---|---|---|
+| **S5 — Catastrófico** | ⬜ | 🟨 | 🟧 | 🟥 | 🟥 |
+| **S4 — Crítico** | 🟨 | 🟨 F9 | 🟧 F1, F4 | 🟥 F6, F11 | 🟥 |
+| **S3 — Moderado** | 🟩 | 🟩 F10 | 🟨 F3, F7, F8, F12 | 🟧 F2, F5 | 🟧 |
+| **S2 — Marginal** | 🟩 | 🟩 | 🟨 | 🟨 | 🟧 |
+| **S1 — Irrelevante** | ⬜ | 🟩 | 🟩 | 🟩 | 🟨 |
 
 ### Legenda de risco por RPN
 
@@ -60,3 +57,6 @@ Severidade
 | F7 — Dose duplicada | 42 | 🟢 Baixo |
 | F10 — Histórico de outro medicamento | 42 | 🟢 Baixo |
 | F12 — Estoque reduzido mais de uma vez | 42 | 🟢 Baixo |
+
+
+
