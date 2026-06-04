@@ -27,10 +27,10 @@ Representação gráfica dos riscos por **Severidade × Ocorrência**. Quanto ma
 
 |  | **O1 — Muito Improvável** | **O2 — Improvável** | **O3 — Pouco Provável** | **O4 — Provável** | **O5 — Altamente Provável** |
 |---|---|---|---|---|---|
-| **S5 — Catastrófico** | ⬜ | 🟨 | 🟧 | 🟥 | 🟥 |
+| **S5 — Catastrófico** | 🟨 | 🟨 | 🟧 | 🟥 | 🟥 |
 | **S4 — Crítico** | 🟨 | 🟨 F9 | 🟧 F1, F4 | 🟥 F6, F11 | 🟥 |
-| **S3 — Moderado** | 🟩 | 🟩 F10 | 🟨 F3, F7, F8, F12 | 🟧 F2, F5 | 🟧 |
-| **S2 — Marginal** | 🟩 | 🟩 | 🟨 | 🟨 | 🟧 |
+| **S3 — Moderado** | 🟩 | 🟩 F10 | 🟨 F3, F7, F8 | 🟧 F2, F5 | 🟧 |
+| **S2 — Marginal** | 🟩 | 🟩 F12 | 🟨 | 🟨 | 🟧 |
 | **S1 — Irrelevante** | ⬜ | 🟩 | 🟩 | 🟩 | 🟨 |
 
 ### Legenda de risco por RPN
