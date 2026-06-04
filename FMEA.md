@@ -1,0 +1,62 @@
+# Análise e Controle de Risco de Produto
+
+## Tabela FMEA
+
+> **S** = Severidade (1–10) | **O** = Ocorrência (1–10) | **D** = Detecção (1–10) | **RPN** = S × O × D
+
+| # | Função | Modo de Falha | Efeito da Falha | S | Causa | O | Ação de Controle / Teste | D | RPN |
+|---|---|---|---|---|---|---|---|---|---|
+| F1 | Cadastro de medicamentos | Nome do medicamento não preenchido | Medicamento cadastrado sem identificação | 9 | Ausência de validação do campo obrigatório | 4 | Validar campo nome antes de salvar | 2 | 72 |
+| F2 | Cadastro de medicamentos | Quantidade cadastrada como zero ou negativa | Controle de estoque incorreto desde o início | 8 | Ausência de validação de valor mínimo | 4 | Validar que quantidade é inteiro positivo | 2 | 64 |
+| F3 | Cadastro de medicamentos | Horário de administração não informado | Medicamento não aparece na lista do dia | 9 | Campo horário não obrigatório | 3 | Tornar horário campo obrigatório no cadastro | 2 | 54 |
+| F4 | Visualizar medicamentos do dia | Medicamentos do dia não exibidos | Cuidador não sabe quais doses administrar | 9 | Erro no filtro por data | 3 | Teste de exibição com medicamentos cadastrados para o dia atual | 3 | 81 |
+| F5 | Visualizar medicamentos do dia | Medicamentos exibidos fora de ordem de horário | Cuidador pode administrar doses na ordem errada | 6 | Ausência de ordenação por horário | 4 | Verificar ordenação cronológica da lista | 3 | 72 |
+| F6 | Registrar administração de medicamento | Dose registrada sem que o medicamento tenha sido administrado | Histórico incorreto | 8 | Ausência de confirmação antes do registro | 4 | Exigir confirmação do cuidador antes de registrar | 3 | 96 |
+| F7 | Registrar administração de medicamento | Dose duplicada registrada no mesmo horário | Histórico e estoque inconsistentes | 7 | Ausência de verificação de registro existente | 3 | Bloquear registro duplicado no mesmo horário do dia | 2 | 42 |
+| F8 | Registrar administração de medicamento | Registro permitido com estoque zerado | Estoque negativo no sistema | 8 | Ausência de verificação de estoque antes do registro | 3 | Bloquear registro quando estoque for zero | 2 | 48 |
+| F9 | Consultar histórico de administrações | Registro de dose não salvo após confirmação | Perda de rastreabilidade | 8 | Falha na persistência dos dados | 2 | Teste de persistência: verificar registro após confirmação | 4 | 64 |
+| F10 | Consultar histórico de administrações | Histórico exibe registros de outro medicamento | Cuidador consulta informação incorreta | 7 | Erro no filtro por medicamento | 2 | Verificar isolamento dos registros por medicamento | 3 | 42 |
+| F11 | Atualização de quantidade | Estoque não reduzido após registro de dose | Medicamento acaba sem aviso prévio | 8 | Erro na lógica de atualização automática | 4 | Verificar redução do estoque após cada registro de dose | 3 | 96 |
+| F12 | Atualização de quantidade | Estoque reduzido mais de uma vez por dose | Estoque zerado antes do previsto | 7 | Duplo disparo do evento de atualização | 3 | Verificar que o estoque é reduzido exatamente 1 unidade por dose | 2 | 42 |
+
+---
+
+## Matriz FMEA
+
+Representação gráfica dos riscos por **Severidade × Ocorrência**. Quanto mais alto e à direita, maior o risco.
+
+```
+Severidade
+10 |                        
+ 9 | F1        F4     F6    
+ 8 | F2  F8    F9  F11 F6   
+ 7 | F5        F12 F10      
+ 6 | F5                     
+   |___________________________
+     1    2    3    4    5   Ocorrência
+```
+
+### Legenda de risco por RPN
+
+| Faixa de RPN | Nível de Risco |
+|---|---|
+| RPN ≥ 90 | 🔴 Alto |
+| 50 ≤ RPN < 90 | 🟡 Médio |
+| RPN < 50 | 🟢 Baixo |
+
+### Classificação dos modos de falha
+
+| Modo | RPN | Nível |
+|---|---|---|
+| F6 — Dose registrada sem administração | 96 | 🔴 Alto |
+| F11 — Estoque não reduzido após dose | 96 | 🔴 Alto |
+| F4 — Medicamentos do dia não exibidos | 81 | 🟡 Médio |
+| F1 — Nome não preenchido | 72 | 🟡 Médio |
+| F5 — Lista fora de ordem | 72 | 🟡 Médio |
+| F2 — Quantidade zero ou negativa | 64 | 🟡 Médio |
+| F9 — Registro não salvo | 64 | 🟡 Médio |
+| F3 — Horário não informado | 54 | 🟡 Médio |
+| F8 — Registro com estoque zerado | 48 | 🟢 Baixo |
+| F7 — Dose duplicada | 42 | 🟢 Baixo |
+| F10 — Histórico de outro medicamento | 42 | 🟢 Baixo |
+| F12 — Estoque reduzido mais de uma vez | 42 | 🟢 Baixo |
