@@ -1,5 +1,10 @@
+# Implementação — Robot Framework com SeleniumLibrary
+
+## Suite de Teste — cadastro.robot
+
+```robot
 *** Settings ***
-Library         SeleniumLibrary
+Library    SeleniumLibrary
 
 Suite Setup       Dado que o cuidador acessa a tela de cadastro de medicamento
 Suite Teardown    E fecha o navegador
@@ -62,4 +67,49 @@ CT05 - Deve validar quantidade inválida
     Então o sistema deve apresentar a mensagem   Quantidade deve ser maior que zero
 
 *** Keywords ***
-Dado que
+Dado que o cuidador acessa a tela de cadastro de medicamento
+    Open Browser    ${URL}    ${BROWSER}
+    Maximize Browser Window
+    Wait Until Element Is Visible    ${INPUT_NOME}    timeout=10s
+
+Recarregar pagina
+    Go To    ${URL}
+    Wait Until Element Is Visible    ${INPUT_NOME}    timeout=10s
+
+Dado que o cuidador informa o nome
+    [Arguments]    ${nome}=${EMPTY}
+    Run Keyword If    '${nome}' != '${EMPTY}'    Input Text    ${INPUT_NOME}    ${nome}
+
+E informa a dose
+    [Arguments]    ${dose}=${EMPTY}
+    Run Keyword If    '${dose}' != '${EMPTY}'    Input Text    ${INPUT_DOSE}    ${dose}
+
+E informa o horario
+    [Arguments]    ${horario}=${EMPTY}
+    Run Keyword If    '${horario}' != '${EMPTY}'    Input Text    ${INPUT_HORARIO}    ${horario}
+
+E informa a quantidade
+    [Arguments]    ${quantidade}=${EMPTY}
+    Run Keyword If    '${quantidade}' != '${EMPTY}'    Input Text    ${INPUT_QUANTIDADE}    ${quantidade}
+
+Quando solicitar o cadastro
+    Click Button    ${BOTAO_CADASTRAR}
+    Sleep    1s
+
+Então o sistema deve apresentar a mensagem
+    [Arguments]    ${mensagem_esperada}
+    Sleep    1s
+    ${texto}=    Execute Javascript    return document.getElementById('mensagem').innerText;
+    Should Be Equal    ${texto}    ${mensagem_esperada}
+
+E fecha o navegador
+    Close Browser
+```
+
+---
+
+## Execução dos Testes
+
+```bash
+python -m robot cadastro.robot
+```
