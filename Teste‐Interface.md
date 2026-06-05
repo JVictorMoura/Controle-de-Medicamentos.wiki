@@ -197,4 +197,62 @@ E fecha o navegador
 ```bash
 python -m robot cadastro.robot
 ```
+# Relatório de Execução de Testes — Interface de Cadastro de Medicamento
+
+## Ambiente de testes
+
+| Item | Valor |
+|---|---|
+| Ferramenta | Robot Framework |
+| Biblioteca | SeleniumLibrary |
+| Navegador | Google Chrome |
+| Ambiente | Localhost |
+| URL | http://localhost:3000/cadastro |
+| Data de execução | _(preencher após execução)_ |
+
+---
+
+## Comando de execução
+
+```bash
+robot cadastro.robot
+```
+
+---
+
+## Evidências dos Casos de Teste
+
+| Caso de Teste | Resultado Esperado | Resultado Obtido | Status |
+|---|---|---|---|
+| CT01 — Cadastro válido | Medicamento cadastrado com sucesso | _(preencher)_ | _(Aprovado/Reprovado)_ |
+| CT02 — Nome obrigatório | Nome é obrigatório | _(preencher)_ | _(Aprovado/Reprovado)_ |
+| CT03 — Dose obrigatória | Dose é obrigatória | _(preencher)_ | _(Aprovado/Reprovado)_ |
+| CT04 — Horário obrigatório | Horário é obrigatório | _(preencher)_ | _(Aprovado/Reprovado)_ |
+| CT05 — Quantidade inválida | Quantidade deve ser maior que zero | _(preencher)_ | _(Aprovado/Reprovado)_ |
+
+---
+
+## Arquivos de Evidência da Execução
+
+Os arquivos abaixo são gerados automaticamente pelo Robot Framework após a execução:
+
+| Arquivo | Descrição | Link |
+|---|---|---|
+| report.html | Resumo executivo da execução dos testes | [Abrir report.html](../report.html) |
+| log.html | Log detalhado da execução dos testes | [Abrir log.html](../log.html) |
+| output.xml | Resultado bruto da execução dos testes | [Abrir output.xml](../output.xml) |
+
+---
+
+## Resumo dos Resultados
+
+| Total de testes | Aprovados | Reprovados |
+|---|---|---|
+| 5 | _(preencher)_ | _(preencher)_ |
+
+---
+
+## Conclusão
+
+_(preencher após execução)_
 
