@@ -98,3 +98,192 @@ Responsável pelo cadastro de novos medicamentos no sistema de controle de medic
   "codigoErro": "HORARIO_INVALIDO"
 }
 ```
+
+
+# Implementação no Postman — Cadastro de Medicamento
+
+## Endpoint
+
+POST http://localhost:8080/medicamentos
+
+---
+
+## Configuração padrão da requisição
+
+### Headers
+
+| Key | Value |
+|---|---|
+| Content-Type | application/json |
+
+### Autenticação
+
+Não aplicável.
+
+---
+
+## Caso de Teste 01 — Cadastro com sucesso
+
+### Body (Request)
+
+```json
+{
+  "nome": "Paracetamol",
+  "dose": "500mg",
+  "horario": "08:00",
+  "quantidade": 30
+}
+```
+
+### Testes (Postman — Tests)
+
+```javascript
+pm.test("Status code deve ser 201", function () {
+    pm.response.to.have.status(201);
+});
+
+pm.test("Mensagem de sucesso", function () {
+    var json = pm.response.json();
+    pm.expect(json.mensagem).to.eql("Medicamento cadastrado com sucesso");
+});
+```
+
+---
+
+## Caso de Teste 02 — Nome vazio
+
+### Body (Request)
+
+```json
+{
+  "nome": "",
+  "dose": "500mg",
+  "horario": "08:00",
+  "quantidade": 30
+}
+```
+
+### Testes (Postman — Tests)
+
+```javascript
+pm.test("Status code deve ser 400", function () {
+    pm.response.to.have.status(400);
+});
+
+pm.test("Mensagem de erro de nome", function () {
+    var json = pm.response.json();
+    pm.expect(json.mensagem).to.eql("Nome é obrigatório");
+});
+```
+
+---
+
+## Caso de Teste 03 — Nome acima do limite
+
+### Body (Request)
+
+```json
+{
+  "nome": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+  "dose": "500mg",
+  "horario": "08:00",
+  "quantidade": 30
+}
+```
+
+### Testes (Postman — Tests)
+
+```javascript
+pm.test("Status code deve ser 400", function () {
+    pm.response.to.have.status(400);
+});
+
+pm.test("Mensagem de erro de nome longo", function () {
+    var json = pm.response.json();
+    pm.expect(json.mensagem).to.eql("Nome excede o limite de 100 caracteres");
+});
+```
+
+---
+
+## Caso de Teste 04 — Dose vazia
+
+### Body (Request)
+
+```json
+{
+  "nome": "Paracetamol",
+  "dose": "",
+  "horario": "08:00",
+  "quantidade": 30
+}
+```
+
+### Testes (Postman — Tests)
+
+```javascript
+pm.test("Status code deve ser 400", function () {
+    pm.response.to.have.status(400);
+});
+
+pm.test("Mensagem de erro de dose", function () {
+    var json = pm.response.json();
+    pm.expect(json.mensagem).to.eql("Dose é obrigatória");
+});
+```
+
+---
+
+## Caso de Teste 05 — Quantidade inválida
+
+### Body (Request)
+
+```json
+{
+  "nome": "Paracetamol",
+  "dose": "500mg",
+  "horario": "08:00",
+  "quantidade": 0
+}
+```
+
+### Testes (Postman — Tests)
+
+```javascript
+pm.test("Status code deve ser 400", function () {
+    pm.response.to.have.status(400);
+});
+
+pm.test("Mensagem de erro de quantidade", function () {
+    var json = pm.response.json();
+    pm.expect(json.mensagem).to.eql("Quantidade deve ser um inteiro positivo");
+});
+```
+
+---
+
+## Caso de Teste 06 — Horário não informado
+
+### Body (Request)
+
+```json
+{
+  "nome": "Paracetamol",
+  "dose": "500mg",
+  "horario": "",
+  "quantidade": 30
+}
+```
+
+### Testes (Postman — Tests)
+
+```javascript
+pm.test("Status code deve ser 400", function () {
+    pm.response.to.have.status(400);
+});
+
+pm.test("Mensagem de erro de horário", function () {
+    var json = pm.response.json();
+    pm.expect(json.mensagem).to.eql("Horário é obrigatório");
+});
+```
