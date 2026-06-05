@@ -147,6 +147,7 @@ pm.test("Mensagem de sucesso", function () {
     pm.expect(json.mensagem).to.eql("Medicamento cadastrado com sucesso");
 });
 ```
+<img width="955" height="700" alt="image" src="https://github.com/user-attachments/assets/86301a1f-0b88-4dfe-85ab-0c0da1f8fdf5" />
 
 ---
 
@@ -175,6 +176,7 @@ pm.test("Mensagem de erro de nome", function () {
     pm.expect(json.mensagem).to.eql("Nome é obrigatório");
 });
 ```
+<img width="951" height="705" alt="image" src="https://github.com/user-attachments/assets/eeb3cf0d-5183-43e4-86c7-521af3a98412" />
 
 ---
 
@@ -203,6 +205,7 @@ pm.test("Mensagem de erro de nome longo", function () {
     pm.expect(json.mensagem).to.eql("Nome excede o limite de 100 caracteres");
 });
 ```
+<img width="947" height="705" alt="image" src="https://github.com/user-attachments/assets/7087a627-1e75-4d72-877c-90dd525ef60c" />
 
 ---
 
@@ -231,6 +234,7 @@ pm.test("Mensagem de erro de dose", function () {
     pm.expect(json.mensagem).to.eql("Dose é obrigatória");
 });
 ```
+<img width="954" height="708" alt="image" src="https://github.com/user-attachments/assets/6a18cd82-d625-47c3-bdcb-1a2c88696135" />
 
 ---
 
@@ -259,6 +263,7 @@ pm.test("Mensagem de erro de quantidade", function () {
     pm.expect(json.mensagem).to.eql("Quantidade deve ser um inteiro positivo");
 });
 ```
+<img width="955" height="709" alt="image" src="https://github.com/user-attachments/assets/ac974b67-67db-49f1-bda6-a6bdcc686a1f" />
 
 ---
 
@@ -287,3 +292,4 @@ pm.test("Mensagem de erro de horário", function () {
     pm.expect(json.mensagem).to.eql("Horário é obrigatório");
 });
 ```
+<img width="949" height="705" alt="image" src="https://github.com/user-attachments/assets/588f5b7b-7e6e-4980-95c5-3c48a9c916be" />
