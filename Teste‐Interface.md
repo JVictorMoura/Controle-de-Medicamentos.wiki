@@ -248,7 +248,7 @@ Os arquivos abaixo são gerados automaticamente pelo Robot Framework após a exe
 
 | Total de testes | Aprovados | Reprovados |
 |---|---|---|
-| 5 | _(preencher)_ | _(preencher)_ |
+| 5 | 5 | 0 |
 
 ---
 
