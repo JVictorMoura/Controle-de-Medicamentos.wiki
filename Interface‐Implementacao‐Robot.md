@@ -10,7 +10,7 @@ Suite Setup       Dado que o cuidador acessa a tela de cadastro de medicamento
 Suite Teardown    E fecha o navegador
 
 *** Variables ***
-${URL}                 file:///C:/faculdade/teste/index.html
+${URL}                 file:///C:/faculdade/teste/index.html (localmente & máquina específica)
 ${BROWSER}             chrome
 
 ${INPUT_NOME}          id=nome
