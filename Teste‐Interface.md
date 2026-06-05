@@ -191,12 +191,6 @@ E fecha o navegador
 ```
 
 ---
-
-## Execução dos Testes
-
-```bash
-python -m robot cadastro.robot
-```
 # Relatório de Execução de Testes — Interface de Cadastro de Medicamento
 
 ## Ambiente de testes
@@ -206,16 +200,16 @@ python -m robot cadastro.robot
 | Ferramenta | Robot Framework |
 | Biblioteca | SeleniumLibrary |
 | Navegador | Google Chrome |
-| Ambiente | Localhost |
-| URL | http://localhost:3000/cadastro |
-| Data de execução | _(preencher após execução)_ |
+| Ambiente | Local (arquivo) |
+| URL | file:///C:/faculdade/teste/index.html |
+| Data de execução | 05/06/2026 |
 
 ---
 
 ## Comando de execução
 
 ```bash
-robot cadastro.robot
+python -m robot cadastro.robot
 ```
 
 ---
@@ -224,23 +218,23 @@ robot cadastro.robot
 
 | Caso de Teste | Resultado Esperado | Resultado Obtido | Status |
 |---|---|---|---|
-| CT01 — Cadastro válido | Medicamento cadastrado com sucesso | _(preencher)_ | _(Aprovado/Reprovado)_ |
-| CT02 — Nome obrigatório | Nome é obrigatório | _(preencher)_ | _(Aprovado/Reprovado)_ |
-| CT03 — Dose obrigatória | Dose é obrigatória | _(preencher)_ | _(Aprovado/Reprovado)_ |
-| CT04 — Horário obrigatório | Horário é obrigatório | _(preencher)_ | _(Aprovado/Reprovado)_ |
-| CT05 — Quantidade inválida | Quantidade deve ser maior que zero | _(preencher)_ | _(Aprovado/Reprovado)_ |
+| CT01 — Cadastro válido | Medicamento cadastrado com sucesso | Medicamento cadastrado com sucesso | Aprovado |
+| CT02 — Nome obrigatório | Nome é obrigatório | Nome é obrigatório | Aprovado |
+| CT03 — Dose obrigatória | Dose é obrigatória | Dose é obrigatória | Aprovado |
+| CT04 — Horário obrigatório | Horário é obrigatório | Horário é obrigatório | Aprovado |
+| CT05 — Quantidade inválida | Quantidade deve ser maior que zero | Quantidade deve ser maior que zero | Aprovado |
 
 ---
 
 ## Arquivos de Evidência da Execução
 
-Os arquivos abaixo são gerados automaticamente pelo Robot Framework após a execução:
+Os arquivos abaixo foram gerados automaticamente pelo Robot Framework após a execução:
 
 | Arquivo | Descrição | Link |
 |---|---|---|
-| report.html | Resumo executivo da execução dos testes | [Abrir report.html](../report.html) |
-| log.html | Log detalhado da execução dos testes | [Abrir log.html](../log.html) |
-| output.xml | Resultado bruto da execução dos testes | [Abrir output.xml](../output.xml) |
+| report.html | Resumo executivo da execução dos testes | [Abrir report.html](https://github.com/JVictorMoura/Controle-de-Medicamentos/blob/main/report.html) |
+| log.html | Log detalhado da execução dos testes | [Abrir log.html](https://github.com/JVictorMoura/Controle-de-Medicamentos/blob/main/log.html) |
+| output.xml | Resultado bruto da execução dos testes | [Abrir output.xml](https://github.com/JVictorMoura/Controle-de-Medicamentos/blob/main/output.xml) |
 
 ---
 
@@ -254,5 +248,4 @@ Os arquivos abaixo são gerados automaticamente pelo Robot Framework após a exe
 
 ## Conclusão
 
-_(preencher após execução)_
-
+Os testes automatizados executados utilizando Robot Framework e SeleniumLibrary apresentaram conformidade com o comportamento esperado da tela de cadastro, sem divergências entre os resultados esperados e os resultados obtidos.
