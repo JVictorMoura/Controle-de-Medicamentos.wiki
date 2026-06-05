@@ -307,7 +307,7 @@ POST /medicamentos
 | Ferramenta | Postman |
 | Ambiente | Local (localhost) |
 | Base URL | http://localhost:8080 |
-| Data de execução | 05/06/2026 |
+| Data de execução | 01/06/2026 |
 
 ---
 
