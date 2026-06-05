@@ -293,3 +293,142 @@ pm.test("Mensagem de erro de horário", function () {
 });
 ```
 <img width="949" height="705" alt="image" src="https://github.com/user-attachments/assets/588f5b7b-7e6e-4980-95c5-3c48a9c916be" />
+
+# Relatório de Execução de Testes — API de Cadastro de Medicamento
+
+## Endpoint testado
+
+POST /medicamentos
+
+## Ambiente de testes
+
+| Item | Valor |
+|---|---|
+| Ferramenta | Postman |
+| Ambiente | Local (localhost) |
+| Base URL | http://localhost:8080 |
+| Data de execução | 05/06/2026 |
+
+---
+
+## Casos de Teste e Evidências
+
+### CT01 — Cadastro com dados válidos
+
+Resultado esperado: 201 — Medicamento cadastrado com sucesso
+Resultado obtido: 201 — Medicamento cadastrado com sucesso
+Status: Aprovado
+
+**Evidência (Response Body — Postman)**
+```json
+{
+  "dados": {
+    "dose": "500mg",
+    "horario": "08:00",
+    "nome": "Paracetamol",
+    "id": 1,
+    "quantidade": 30
+  },
+  "mensagem": "Medicamento cadastrado com sucesso",
+  "status": "sucesso"
+}
+```
+
+---
+
+### CT02 — Nome vazio
+
+Resultado esperado: 400 — Nome é obrigatório
+Resultado obtido: 400 — Nome é obrigatório
+Status: Aprovado
+
+**Evidência (Response Body — Postman)**
+```json
+{
+  "status": "erro",
+  "mensagem": "Nome é obrigatório",
+  "codigoErro": "NOME_INVALIDO"
+}
+```
+
+---
+
+### CT03 — Nome acima do limite
+
+Resultado esperado: 400 — Nome excede o limite de 100 caracteres
+Resultado obtido: 400 — Nome excede o limite de 100 caracteres
+Status: Aprovado
+
+**Evidência (Response Body — Postman)**
+```json
+{
+  "status": "erro",
+  "mensagem": "Nome excede o limite de 100 caracteres",
+  "codigoErro": "NOME_MUITO_LONGO"
+}
+```
+
+---
+
+### CT04 — Dose vazia
+
+Resultado esperado: 400 — Dose é obrigatória
+Resultado obtido: 400 — Dose é obrigatória
+Status: Aprovado
+
+**Evidência (Response Body — Postman)**
+```json
+{
+  "status": "erro",
+  "mensagem": "Dose é obrigatória",
+  "codigoErro": "DOSE_INVALIDA"
+}
+```
+
+---
+
+### CT05 — Quantidade inválida
+
+Resultado esperado: 400 — Quantidade deve ser um inteiro positivo
+Resultado obtido: 400 — Quantidade deve ser um inteiro positivo
+Status: Aprovado
+
+**Evidência (Response Body — Postman)**
+```json
+{
+  "status": "erro",
+  "mensagem": "Quantidade deve ser um inteiro positivo",
+  "codigoErro": "QUANTIDADE_INVALIDA"
+}
+```
+
+---
+
+### CT06 — Horário não informado
+
+Resultado esperado: 400 — Horário é obrigatório
+Resultado obtido: 400 — Horário é obrigatório
+Status: Aprovado
+
+**Evidência (Response Body — Postman)**
+```json
+{
+  "status": "erro",
+  "mensagem": "Horário é obrigatório",
+  "codigoErro": "HORARIO_INVALIDO"
+}
+```
+
+---
+
+## Resumo dos Resultados
+
+| Total de testes | Aprovados | Reprovados |
+|---|---|---|
+| 6 | 6 | 0 |
+
+---
+
+## Conclusão
+
+Os testes executados apresentaram conformidade com o comportamento esperado do endpoint, sem divergências entre resultado obtido e resultado esperado.
