@@ -235,7 +235,8 @@ Os arquivos abaixo foram gerados automaticamente pelo Robot Framework após a ex
 | report.html | Resumo executivo da execução dos testes | [Abrir report.html](https://github.com/JVictorMoura/Controle-de-Medicamentos/blob/main/report.html) |
 | log.html | Log detalhado da execução dos testes | [Abrir log.html](https://github.com/JVictorMoura/Controle-de-Medicamentos/blob/main/log.html) |
 | output.xml | Resultado bruto da execução dos testes | [Abrir output.xml](https://github.com/JVictorMoura/Controle-de-Medicamentos/blob/main/output.xml) |
-<img width="1896" height="944" alt="image" src="https://github.com/user-attachments/assets/d71de824-6be6-4b56-ad50-3a13d3803e87" />
+<img width="1881" height="728" alt="image" src="https://github.com/user-attachments/assets/67fce37e-8cff-4a87-8989-9b6068a606b9" />
+
 
 ---
 
