@@ -431,4 +431,4 @@ Status: Aprovado
 
 ## Conclusão
 
-Os testes executados apresentaram conformidade com o comportamento esperado do endpoint, sem divergências entre resultado obtido e resultado esperado.
+Os testes executados de acordo comportamento esperado do endpoint, sem divergências entre resultado obtido e resultado esperado.
